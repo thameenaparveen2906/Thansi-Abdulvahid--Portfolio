@@ -9,7 +9,7 @@ export default function Nav({ theme, toggleTheme }) {
   return (
     <nav className="nav">
       <a className="brand" href="#top" onClick={() => setOpen(false)}>
-        <span className="logo">TA</span> Thansi Abdulvahid
+        <span className="logo"></span> Thansi Abdulvahid
       </a>
       <div className={`links ${open ? "open" : ""}`}>
         {links.map(([id, label]) => (
