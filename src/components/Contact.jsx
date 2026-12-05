@@ -24,7 +24,7 @@ export default function Contact() {
           <div><span>LinkedIn</span><a href={profile.linkedin} target="_blank" rel="noopener noreferrer">in/thansiabdulvahid</a></div>
         </div>
         <p className="copyright">© {new Date().getFullYear()} Thansi Abdulvahid</p>
-        <a className="signature" href="https://thameena-parveen-personal-portfolio.vercel.app/" target="_blank" rel="noreferrer">Done by Thameena Parveen</a>
+      
       </Reveal>
     </footer>
   );
