@@ -141,5 +141,3 @@ footer{margin-top:96px;padding-block:56px 32px;border-top:2px solid var(--accent
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
 }
-.signature{font-family:'Segoe Script','Brush Script MT',cursive;font-size:1.15rem;color:var(--teal)}
-.footer{flex-wrap:wrap;align-items:right}
